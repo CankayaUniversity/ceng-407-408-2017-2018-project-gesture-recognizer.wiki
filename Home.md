@@ -1,0 +1,3 @@
+Welcome to the ceng-407-408-project-gesture-recognizer wiki!
+
+Gesture recognition is a trend topic in computer science and language technology which aims to interpret human gestures by using mathematical models. Gestures can be made by any bodily motion or posture but usually originate from the face or limbs. This project involves development of a wearable technology such as wristband for hand or foot which renders possible training of gestures of the user and can be used as a remote controller device in human-computer interfaces or VR systems. This includes controlling any indoor device such as phone, TV, computer and can take place in many business and entertainment practices.
