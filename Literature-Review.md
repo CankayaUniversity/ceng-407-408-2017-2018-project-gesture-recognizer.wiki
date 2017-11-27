@@ -1,4 +1,4 @@
-#Gesture Recognition Techniques
+# Gesture Recognition Techniques
 
 ## 1 Gesture Recognition in Computer Science Literature
 
