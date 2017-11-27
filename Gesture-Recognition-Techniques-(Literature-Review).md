@@ -1,3 +1,5 @@
+
+***
 ## Abstract
 
 	
@@ -20,3 +22,7 @@ It is possible to mention also there could be hybrid technology. In some studies
 The remainder of this paper is organized as follow: Section 2 summarizes the gesture recognition technology. Section 3 gives application areas and some example from previous works. Section 4 is the overview of this paper. Section 5 shows the reference lists. 
 
 # 2. Technologies for Gesture Recognition
+
+## 2.1 Image Based Gesture Recognition
+
+The first type technology for gesture recognition is image based tech. In this kind of technology, the movement of the body is recorded by a camera(s) or a depth sensor. If the a single or multiple camera is used, the video coming from camera(s) turns into the frames and these frames are filtered to remove non-essential information and empower the essential part of it. [4] After recognizing the gesture, the computer has to compare the gesture that is defined before. If a single camera is used there will be a angle restriction for the recognizing gesture but the process will be fast. If stereo camera is used, the 3D environment can be perceived. The disadvantage of stereo camera is to have calibration difficulties and problems such as computational complexity [2]. If the depth sensor is used, the computer has the deep map of the what is seen in the camera in a short range. To using this depth information, it is easy to have an 3d model of the gesture [5].Depth sensor is an easy and cheap solution to recognition problem. Advantages and disadvantages of image based gesture recognition summarized in table 1.
