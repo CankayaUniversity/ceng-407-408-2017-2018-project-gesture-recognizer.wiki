@@ -10,3 +10,4 @@ Gestures are crucial part of human communication. Gestures can be defined as mea
 
 
 The problem with the gesture recognition is to make computer understand the meaning of gestures. Today there are different technologies for gesture recognition. These technologies categorized under different sub-title in every paper related with the gesture recognition. Liu and Wand  [2] separates these technologies under two sub-categories as Image based, and Non-image based. Image based technologies includes a single camera, a stereo camera and a depth sensor. Non-image based technologies includes wearable materials such as a glove or a band or non-wearable technologies. This paper was written based on this classification which can be seen at figure 1.
+![Figure 1: Gesture Recognition Techniques](https://i.hizliresim.com/d7rZ3D.png)
