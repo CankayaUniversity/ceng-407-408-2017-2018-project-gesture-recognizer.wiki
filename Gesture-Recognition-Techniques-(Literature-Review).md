@@ -92,3 +92,18 @@ _**Table 3: Comparison of image based and non-image based technologies**_
 
 
 Due to this table the band (Non-image based technology) is decided to use for the ‘gesture recognizer strap with motion sensor’ project. 
+
+# 5 References
+
+* [1] 	D. Geer, "Will gesture recognition technology point the way?," Computer, pp. 20-23, 2004. 
+* [2] 	W. L. Liu H., «Gesture recognition for human-robot collaboration: A review,» Industrial Ergonomics, 2017. 
+* [3] 	J. Joseph J. LaViola, «A Survey of Hand Posture and Gesture Recognition Techniques and Technology,» Brown University Providence, , RI,USA, 1999.
+* [4] 	N. A. S. S. Prapatş Garg, «Vision Based Hand Gesture Recognition,» International Journal of Computer and Information Engineering, 2009. 
+* [5] 	R. Vadehra, «Gesture Recognition Technology». 
+* [6] 	K. M. T. T. Ryo Izuta, «Early Gesture Recognition method with an accelerometer,» International Journal of Pervasive Computing and Communications, pp. 270-287, 2015. 
+* [7] 	B. F. e. al., «3D Human Gesture Capturing and Recognition by the IMMU-based data glove,» Neurocomputing, 2017. 
+* [8] 	M. Covarrubias, M. Bordegoni ve U. Cugini, «A hand gestural interaction system for handling a desktop haptic strip for shape rendering,» Sensors and Actuators A: Physical, pp. 500-511, 2015. 
+* [9] 	D. Lopes, V. Nunes, P. Parreira, S. Paulo, P. Rego, M. Neves, P. Redrigues ve J. Jorge, «On the utility of 3d hand cursors to explore the medical volume datasets with a touchless interface,» Journal of Biomedical Informatics, pp. 140-149, 2017. 
+* [10] 	H. Liao ve ZheQu, «Virtual Experiment System for Electrician Training,» %1 içinde International Conference on Mechatronic Sciences, Electric Engineering and Computer, China, 2013. 
+
+
