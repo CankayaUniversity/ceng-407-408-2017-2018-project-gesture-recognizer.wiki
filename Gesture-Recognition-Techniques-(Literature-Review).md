@@ -104,6 +104,6 @@ Due to this table the band (Non-image based technology) is decided to use for th
 * [7] 	B. F. e. al., «3D Human Gesture Capturing and Recognition by the IMMU-based data glove,» Neurocomputing, 2017. 
 * [8] 	M. Covarrubias, M. Bordegoni ve U. Cugini, «A hand gestural interaction system for handling a desktop haptic strip for shape rendering,» Sensors and Actuators A: Physical, pp. 500-511, 2015. 
 * [9] 	D. Lopes, V. Nunes, P. Parreira, S. Paulo, P. Rego, M. Neves, P. Redrigues ve J. Jorge, «On the utility of 3d hand cursors to explore the medical volume datasets with a touchless interface,» Journal of Biomedical Informatics, pp. 140-149, 2017. 
-* [10] 	H. Liao ve ZheQu, «Virtual Experiment System for Electrician Training,» %1 içinde International Conference on Mechatronic Sciences, Electric Engineering and Computer, China, 2013. 
+* [10] 	H. Liao ve ZheQu, «Virtual Experiment System for Electrician Training,»  International Conference on Mechatronic Sciences, Electric Engineering and Computer, China, 2013. 
 
 
