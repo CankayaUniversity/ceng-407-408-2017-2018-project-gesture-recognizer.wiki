@@ -149,3 +149,93 @@ _Exception Path:_
 1. The program fails and does not run.
 
 
+#### 3.2.1.2	Use Case: Test Gestures
+
+_Initial Step-by-Step Description:_
+1. User wears the wristband.
+1. User runs the application.
+1. User opens the recognition mode.
+1. User make gestures.
+1. The system gives responses to these by saying to user if it recognizes the gesture or not.
+
+_Exception Path:_
+1. User runs the application.
+1. User opens the recognition mode.
+1. User make gestures.
+1. The system does not perceive any gestures. 
+1. The system starts to wait for an input gesture until the application terminated.
+
+#### 3.2.1.3	Use Case: Add Gesture 
+_Initial Step-by-Step Description:_
+1. User wears the wristband.
+1. User runs the application.
+1. User opens the training mode.
+1. User picks to add gesture.
+1. User make gestures.
+1. The system saves these gestures to its database
+
+_Exception Path:_
+1. User wears the wristband.
+1. User runs the application.
+1. User opens the training mode.
+1. User picks to add gesture.
+1. User make gestures.
+1. The system fails to save this gestures to its database 
+ 
+#### 3.2.1.4	Use Case: Delete Gesture
+
+_Initial Step-by-Step Description:_
+1. User wears the wristband.
+1. User runs the application.
+1. User opens the training mode.
+1. User pick to delete gestures.
+1. User enter the name of gesture or the number of gesture.
+1. The system deletes the gesture from its database.
+
+_Exception Path:_
+1. User wears the wristband.
+1. User runs the application.
+1. User opens the training mode.
+1. User pick to delete gestures.
+1. User enter the name of gesture or the number of gesture.
+1. The system fails to delete the gesture from its database.
+
+### 3.2.2	Developer Use Cases
+**Use Cases:**
+* All use case of the user is also use case of the developer (Run the Application, Test Gestures, Add Gesture, Delete Gesture)
+* Initialize the api
+* Terminate the api
+
+**Diagram:**
+
+[![image](https://i.hizliresim.com/WGO9d2.png)](https://hizliresim.com/WGO9d2)
+
+**Figure 5: Developer Use Case**
+
+**Brief Description:** The main difference between the user and the developer is that the developer has a programming background and have an enough information about how to use unit 3D.
+
+#### 3.2.2.1	Use Case: Initialize the api 
+_Initial Step-by-Step Description:_
+1. Developer runs the unity 3d
+1. Developer initialize the api
+1. Developer gets sensor data in unity 3d
+
+_Exception Path:_
+1. Developer runs the unity 3d
+1. Developer initializes the api
+1. Developer fails to get sensor data in unity 3d
+#### 3.2.2.2	Use Case: Terminate the api
+_Initial Step-by-Step Description:_
+1. Developer terminates the api.
+
+_Exception Path:_
+1. Developer fails to terminate api.
+
+## 3.3	Non-Functional Requirements
+Some important non-functional requirements for the system are listed below.
+* 	**Accessibility:** The gesture information should be kept in json objects. 
+* 	**Usability:** The system accepts the movement as gesture if the acceleration is at least 0. 001g in the direction of movement. Moreover the movements cannot take too short time or too long time to be accepted as a gesture.
+* 	**Performance:** The system should recognize the gesture in at most 5 seconds.
+* 	**Safety:** Sensor on the wristband should be protected from outside factors
+
+
