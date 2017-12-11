@@ -28,15 +28,12 @@
 3.3	Non-Functional Requirements	
 
 # Table of Figures
-Figure 1: Use case of overall project	
+Figure 1: Use case of the project	
 
 Figure 2: Activity diagram of training mode	
 
 Figure 3: Activity diagram of recognition mode	
 
-Figure 4:  User use case	
-
-Figure 5: Developer Use Case	
 
 # 1.	Introduction
 ## 1.1	Purpose 
@@ -48,7 +45,7 @@ Intent of this project is to develop a low cost, multipurpose remote controller 
 This project includes reading data from sensors and extracting features from this data. Considering the training dataset, an algorithm will be applied to detect the gesture. There could be an application programming interface addition to work with Unity 3D.
  
 ## 1.3 Glossary
-[![image](https://i.hizliresim.com/0G5LYL.png)](https://hizliresim.com/0G5LYL)
+[![image](https://i.hizliresim.com/g9QqLb.png)](https://hizliresim.com/g9QqLb)
 
 ## 1.4	Overview of Document 
 The second section of the document describes the overall system with showing a diagram. Moreover, the second section contains the functionalities of the project and user characteristic. Last chapter gives the detail about requirements of system. It has three subtitles: external interface requirements, functional and non-functional requirements.
@@ -57,13 +54,13 @@ The second section of the document describes the overall system with showing a d
 ## 2.1	Product Perspective
 Gesture Recognizer Strap using Motion Sensor project recognizes the gestures user makes using a wearable technology which is a wristband. The project is responsible to only recognizes gestures not the postures. The purpose of the project is to developed remote controller device.
 
-There are 2 actors in this project: user and developer. The user has a wristband on his/her arm. Sensors on the wristband tracks the moves of the arm. The user could be some basic properties. In the section 2.3 the characteristics that the user have is mentioned. Developer could be a user but not every user can be a developer. The main difference between them is to developer have programing background and have enough information to use programs such as unity. 
+There is only one actors in this project: developer. The developer has a wristband on his/her arm. Sensors on the wristband tracks the moves of the arm. The developer has some basic properties. In the section 2.3 the characteristics that the developer have is mentioned. 
 
 A use case of the project can be shown in figure 1.
 
-[![image](https://i.hizliresim.com/kXPJ2y.png)](https://hizliresim.com/kXPJ2y)
+[![image](https://i.hizliresim.com/Oyj033.png)](https://hizliresim.com/Oyj033)
 
-**Figure 1: Use case of overall project**
+**Figure 1: Use case of the project**
 
 ## 2.2	Product Functions
 
@@ -74,9 +71,9 @@ In the training mode system takes raw data from the sensor, then it detects the 
 
 **Figure 2: Activity diagram of training mode**
 
-In the recognition mode the systems again take raw data from the sensor and detects the gestural information. Compares this information with the predefined gesture information (from training) to see if there is a match. If there is a match system recognizes the gesture. System gives results to the users about if the gesture is recognized or not. The activity diagram of recognition mode can be seen at figure 3.
+In the recognition mode the systems again take raw data from the sensor and detects the gestural information. Compares this information with the predefined gesture information (from training) to see if there is a match. If there is a match system recognizes the gesture. System gives results to the developer about if the gesture is recognized or not. The activity diagram of recognition mode can be seen at figure 3.
 
-[![image](https://i.hizliresim.com/Ey16Eq.png)](https://hizliresim.com/Ey16Eq)
+[![image](https://i.hizliresim.com/LOjy2z.png)](https://hizliresim.com/LOjy2z)
 
 **Figure 3: activity diagram of recognition mode**
 
@@ -85,18 +82,14 @@ System functions can be summarizing as:
 * System shall detect the gestural information from the incoming data. 
 * System shall hold the data for each identified gesture in database. 
 * System shall determine a gesture is in its database or not. 
-* System shall give a reaction to the user indicating that if it finds the gesture in its database or not. 
+* System shall give a reaction to the developer indicating that if it finds the gesture in its database or not. 
 * System should provide an API between its own program and unity 3D.
 
 ## 2.3	User Characteristics
-**User:**
-*  The people who can wear (at least they have one leg or arm) and do not have an issue about moving leg or arm the wristband can uses this product.
-* 	The people who above 5 years of age due to lack of understanding the usage of device.
-* 	The people who do not have the mental illness that prevent to understand how to use it.
-
 **Developer:**
+* The people who can wear (at least they have one leg or arm) and do not have an issue about moving leg or arm the wristband can uses this product.
 * The people who have the programmer background or the necessary information to work with unity 3d environment.
-* The people who have the user characteristic.
+
 
 ## 2.4	Operating Environment
 
@@ -119,117 +112,90 @@ For the myAHRS+ sensor, its own library will be used.
 ### 3.1.4	Communications Interfaces
 There are no external communications interface requirements.
 ## 3.2	Functional Requirements
-There are 2 actors like it is mentioned before. These are developer and the user. 
-### 3.2.1	User Use Case
+There is only one actor like it is mentioned before: developer. 
+### 3.2.1	Developer Use Case
 **Use Cases:**
-* Run the Application
+* Initialize the api
 * Test Gestures
 * Add Gesture
 * Delete Gesture
+* Terminate the api
 
-**Diagram:**
-
-[![image](https://i.hizliresim.com/Ayl6qX.png)](https://hizliresim.com/Ayl6qX)
-
-**Figure 4:  User use case**
-
+**Diagram:** The diagram is given in figure 1.
 
 **Brief Description:**
- For this project user basically has 4 capabilities. One of them running the application so that the code starts to be executed and algorithms starts to work. The other duty is to test gestures by making a gesture to find out if the gesture is recognized. Moreover, the user has to train the system by adding and deleting the gestures.
+ For this project developer basically has 5 capabilities. One of them initializing the api to have the gestural information in the unity 3d platform. The other duty is to test gestures by making a gesture to find out if the gesture is recognized. Moreover, the developer has to train the system by adding and deleting the gestures. Also, developer has to be capable of to terminate the api.
 
-#### 3.2.1.1	Use Case: Run the application
 
+#### 3.2.1.1	Use Case: Initialize the api 
 _Initial Step-by-Step Description:_
-1. User opens the command line interface.
-1. User runs the application from command line interface
+1.	Developer runs the unity 3d
+1.	Developer initialize the api
+1.	Developer gets sensor data in unity 3d
 
 _Exception Path:_
-1. User opens the command line interface.
-1. User try to run the application from command line interface.
-1. The program fails and does not run.
+1.	Developer runs the unity 3d
+1.	Developer initializes the api
+1.	Developer fails to get sensor data in unity 3d
 
-
-#### 3.2.1.2	Use Case: Test Gestures
-
+#### 3.2.1.2	Use Case: Terminate the api
 _Initial Step-by-Step Description:_
-1. User wears the wristband.
-1. User runs the application.
-1. User opens the recognition mode.
-1. User make gestures.
-1. The system gives responses to these by saying to user if it recognizes the gesture or not.
+1.	Developer terminates the api.
 
 _Exception Path:_
-1. User runs the application.
-1. User opens the recognition mode.
-1. User make gestures.
+1.	Developer fails to terminate api.
+
+
+#### 3.2.1.3	Use Case: Test Gestures
+
+_Initial Step-by-Step Description:_
+1. Developer wears the wristband.
+1. Developer runs the application.
+1. Developer opens the recognition mode.
+1. Developer make gestures.
+1. The system gives responses to these by saying to developer if it recognizes the gesture or not.
+
+_Exception Path:_
+1. Developer runs the application.
+1. Developer opens the recognition mode.
+1. Developer make gestures.
 1. The system does not perceive any gestures. 
 1. The system starts to wait for an input gesture until the application terminated.
 
-#### 3.2.1.3	Use Case: Add Gesture 
+#### 3.2.1.4	Use Case: Add Gesture 
 _Initial Step-by-Step Description:_
-1. User wears the wristband.
-1. User runs the application.
-1. User opens the training mode.
-1. User picks to add gesture.
-1. User make gestures.
+1. Developer wears the wristband.
+1. Developer runs the application.
+1. Developer opens the training mode.
+1. Developer picks to add gesture.
+1. Developer make gestures.
 1. The system saves these gestures to its database
 
 _Exception Path:_
-1. User wears the wristband.
-1. User runs the application.
-1. User opens the training mode.
-1. User picks to add gesture.
-1. User make gestures.
+1. Developer wears the wristband.
+1. Developer runs the application.
+1. Developer opens the training mode.
+1. Developer picks to add gesture.
+1. Developer make gestures.
 1. The system fails to save this gestures to its database 
  
-#### 3.2.1.4	Use Case: Delete Gesture
+#### 3.2.1.5	Use Case: Delete Gesture
 
 _Initial Step-by-Step Description:_
-1. User wears the wristband.
-1. User runs the application.
-1. User opens the training mode.
-1. User pick to delete gestures.
-1. User enter the name of gesture or the number of gesture.
+1. Developer wears the wristband.
+1. Developer runs the application.
+1. Developer opens the training mode.
+1. Developer pick to delete gestures.
+1. Developer enter the name of gesture or the number of gesture.
 1. The system deletes the gesture from its database.
 
 _Exception Path:_
-1. User wears the wristband.
-1. User runs the application.
-1. User opens the training mode.
-1. User pick to delete gestures.
-1. User enter the name of gesture or the number of gesture.
+1. Developer wears the wristband.
+1. Developer runs the application.
+1. Developer opens the training mode.
+1. Developer pick to delete gestures.
+1. Developer enter the name of gesture or the number of gesture.
 1. The system fails to delete the gesture from its database.
-
-### 3.2.2	Developer Use Cases
-**Use Cases:**
-* All use case of the user is also use case of the developer (Run the Application, Test Gestures, Add Gesture, Delete Gesture)
-* Initialize the api
-* Terminate the api
-
-**Diagram:**
-
-[![image](https://i.hizliresim.com/WGO9d2.png)](https://hizliresim.com/WGO9d2)
-
-**Figure 5: Developer Use Case**
-
-**Brief Description:** The main difference between the user and the developer is that the developer has a programming background and have an enough information about how to use unit 3D.
-
-#### 3.2.2.1	Use Case: Initialize the api 
-_Initial Step-by-Step Description:_
-1. Developer runs the unity 3d
-1. Developer initialize the api
-1. Developer gets sensor data in unity 3d
-
-_Exception Path:_
-1. Developer runs the unity 3d
-1. Developer initializes the api
-1. Developer fails to get sensor data in unity 3d
-#### 3.2.2.2	Use Case: Terminate the api
-_Initial Step-by-Step Description:_
-1. Developer terminates the api.
-
-_Exception Path:_
-1. Developer fails to terminate api.
 
 ## 3.3	Non-Functional Requirements
 Some important non-functional requirements for the system are listed below.
