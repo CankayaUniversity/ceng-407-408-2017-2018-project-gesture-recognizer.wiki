@@ -46,7 +46,7 @@ The software has two different modes for the usage. These modes are training mod
 
 
 ## 1.3 Glossary
-Glossary
+[![image](https://i.hizliresim.com/QpkJJV.png)](https://hizliresim.com/QpkJJV)
 ## 1.4 Overview
 The second section of the document describes system architecture. It includes the methods and algorithms that will be used to develop this project. Also, it includes class diagram of the project and description of the functions. Third section includes data design and which structure will be used as database. Last chapter describes the user interface of the software. 
 ## 1.5 Reference Material
@@ -84,9 +84,9 @@ Dynamic time warping algorithm is an optimal alignment algorithm for 2 sequences
 The template matching methodology stores the raw sensor values in the templates. The raw sensor values are the yaw, pitch and roll angels. If you make your arm parallel to the ground and turn around yourself, the sensor values will be different for every direction, but the posture is not changed during this movement. Same thing is valid for the gestures. If you move your arm from left to the right the sensor values will be different according to your arms direction during in this time interval. This means after the training, you must find your exact training position including the direction to make your gesture recognize. One way to solve this problem is to store the angle differences not the angles (not the position.). Therefore, looking at the differences the movements is same or not same can be specified. Another way to solve this problem is to store the input values as a quaternion. Then make a calibration before each time you want to test the gestures. Thanks to this calibration, the system knows the angle difference between the data in the training mode and the data coming from the testing (input data) and the system can rotate the input data (testing data) and make a comparison between templates. 
 	 
 ## 2.2 Class Diagram
-The class diagram of this project can be seen at figure 1. Basically, there are 2 classes for this project. One is the gesture object. It has its own data coming from sensor which are pitch roll and yaw angles. The template of the gesture will be hold at temp variable. Also, Gesture has its own unique id to define itself. Lastly making a gesture takes time. Therefore, gesture will have a time interval field. Developer is the actor of the project. The capabilities of developer is given in the user interface class. The relationship between these 2 class is association.
+The class diagram of this project can be seen at figure 1. Basically, there are 2 classes for this project. One is the gesture object. It has its own data coming from sensor which are pitch roll and yaw angles. Since a gesture contains more than one posture, these variables will be an array to hold all different position of the arm in a gesture. The template of the gesture will be hold at featureVec variable. Also, Gesture has its own unique id to define itself. Moreover, there will be a class number which basically contains the identified gesture’s id number as class. Lastly making a gesture takes time. Therefore, gesture will have a time interval field which named as duration. Developer is the actor of the project. The capabilities of developer is given in the user interface class. The relationship between these 2 class is association.
 
- [![image](https://i.hizliresim.com/EyXmD9.png)](https://hizliresim.com/EyXmD9)
+[![image](https://i.hizliresim.com/1G92rB.png)](https://hizliresim.com/1G92rB)
 
 Figure 1: Class Diagram
 
