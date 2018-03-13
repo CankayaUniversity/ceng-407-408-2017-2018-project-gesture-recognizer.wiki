@@ -15,15 +15,15 @@
 ##### 2.3.2 User Interface Class
 ### 3.Data Design	
 #### 3.1 Data Description	
-
+### 4. HUMAN INTERFACE DESIGN	
 # TABLE OF FİGURES
 Figure 1: Class Diagram	
 
 Figure 2: JSON object holds name/value pairs
 	
-Figure 3: CLI- Gesture is recognized	
+Figure 3: CLI- Example Execution
 
-Figure 4: CLI-Gesture is not recognized	
+
 
 # 1. INTRODUCTION
 ## 1.1 Purpose
@@ -107,7 +107,7 @@ The function of the user interface class is mentioned below.
 * 	IntıalizeApi: This function is responsible to initialize the api .
 * 	TerminateApi: This function is responsible to terminate the api.
 
-# 3.Data Design
+# 3.DATA DESIGN
 ## 3.1 Data Description
 All gestural information including raw data coming from the sensors and template will be held into the gesture object. In the training, some of the gestures must be defined to the system. They could be stored as permanently. Therefore, there will be a database to hold gesture objects in the training. On the other hand, the gestures for using testing won’t be stored in the database.
 
@@ -130,18 +130,9 @@ There are a lot of C/C++ library to use for read from/write to the JSON objects.
 * 	JSONSL
 # 4. HUMAN INTERFACE DESIGN
 ## 4.1 Overview of User Interface
-There will be no graphical user interface. This project will have only command line interface.
+There will be no graphical user interface. This project will have only command line interface. In windows the directory of a file has to be written to command line for execution of the file. Therefore, to execute this program you should write its directory. The program takes 2 parameters that can be seen from the given figure below. The first parameter is the mode name. Second parameter is the port of computer which communicates with the sensor. If one of these parameters are invalid or if user enters less than 2 parameter, program would give an error.
 
-## 4.2 Screen Images
-The screen images of command line interface will be like these:
+[![image](https://i.hizliresim.com/PlA53O.png)](https://hizliresim.com/PlA53O)
 
-* 	When the gesture is recognized:
- 
-[![image](https://i.hizliresim.com/ROWrgj.png)](https://hizliresim.com/ROWrgj)
-Figure 3: CLI- Gesture is recognized
+Figure 3: CLI- Example Execution
 
-* 	When the gesture is not recognized:
-
- [![image](https://i.hizliresim.com/nJXQyg.png)](https://hizliresim.com/nJXQyg)
-
-Figure 4: CLI-Gesture is not recognized
