@@ -177,3 +177,27 @@ Here list all the related test cases for this feature
 [![image](https://i.resimyukle.xyz/B4PfAH.png)](https://resimyukle.xyz/resim/B4PfAH)
 ## 7.6 	GTM.CG.01
 [![image](https://i.resimyukle.xyz/98IPdf.png)](https://resimyukle.xyz/resim/98IPdf)
+## 7.7 	GTM.CG.02
+[![image](https://i.resimyukle.xyz/NcVP68.png)](https://resimyukle.xyz/resim/NcVP68)
+## 7.8 	GTM.CoG.01
+[![image](https://i.resimyukle.xyz/x3cNeW.png)](https://resimyukle.xyz/resim/x3cNeW)
+## 7.9 	GTM.SR.01
+[![image](https://i.resimyukle.xyz/KzG3US.png)](https://resimyukle.xyz/resim/KzG3US)
+## 7.10 	GTM.SR.02
+[![image](https://i.resimyukle.xyz/fM0fCI.png)](https://resimyukle.xyz/resim/fM0fCI)
+## 7.11 	GTM.NTD.02
+[![image](https://i.resimyukle.xyz/5OHBef.png)](https://resimyukle.xyz/resim/5OHBef)
+## 7.12 	API.I.01
+[![image](https://i.resimyukle.xyz/19S8TN.png)](https://resimyukle.xyz/resim/19S8TN)
+## 7.13 	API.I.02
+[![image](https://i.resimyukle.xyz/04BNdT.png)](https://resimyukle.xyz/resim/04BNdT)
+## 7.14 	API.T.01
+[![image](https://i.resimyukle.xyz/TNSyB8.png)](https://resimyukle.xyz/resim/TNSyB8)
+## 7.15 	API.T.02
+[![image](https://i.resimyukle.xyz/NULW9M.png)](https://resimyukle.xyz/resim/NULW9M)
+## 7.16 	CLI.EP.01
+[![image](https://i.resimyukle.xyz/VH3UJK.png)](https://resimyukle.xyz/resim/VH3UJK)
+## 7.17 	CLI.EP.02
+[![image](https://i.resimyukle.xyz/VS7AUG.png)](https://resimyukle.xyz/resim/VS7AUG)
+## 7.18 	CLI.EP.03
+[![image](https://i.resimyukle.xyz/8H5fRV.png)](https://resimyukle.xyz/resim/8H5fRV)
