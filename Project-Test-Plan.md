@@ -29,22 +29,22 @@
 #### 6.4.1 Subfeatures to be tested	
 #### 6.4.2 Test Cases	
 ## 7.	Detailed Test Cases	
-7.1	TM.CG.01	
-7.2	TM.EFV.01	
-7.3	TM.SG.01	
-7.4	TM.SG.02	
-7.5	TM.DG.01	
-7.6	GTM.CG.01	
-7.7	GTM.CG.02	
-7.8	GTM.CoG.01	
-7.9	GTM.SR.01	
-7.10	GTM.SR.02	
-7.11	GTM.NTD.02	
-7.12	API.I.01	
-7.13	API.I.02	
-7.14	API.T.01	
-7.15	API.T.02	
-7.16	CLI.EP.01	
-7.17	CLI.EP.02	
-7.18	CLI.EP.03	
+### 7.1	TM.CG.01	
+### 7.2	TM.EFV.01	
+### 7.3	TM.SG.01	
+### 7.4	TM.SG.02	
+### 7.5	TM.DG.01	
+### 7.6	GTM.CG.01	
+### 7.7	GTM.CG.02	
+### 7.8	GTM.CoG.01	
+### 7.9	GTM.SR.01	
+### 7.10	GTM.SR.02	
+### 7.11	GTM.NTD.02	
+### 7.12	API.I.01	
+### 7.13	API.I.02	
+### 7.14	API.T.01	
+### 7.15	API.T.02	
+### 7.16	CLI.EP.01	
+### 7.17	CLI.EP.02	
+### 7.18	CLI.EP.03	
 
