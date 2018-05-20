@@ -45,7 +45,7 @@ Intent of this project is to develop a low cost, multipurpose remote controller 
 This project includes reading data from sensors and extracting features from this data. Considering the training dataset, an algorithm will be applied to detect the gesture. There could be an application programming interface addition to work with Unity 3D.
  
 ## 1.3 Glossary
-[![image](https://i.hizliresim.com/g9QqLb.png)](https://hizliresim.com/g9QqLb)
+[![nXaSR.md.png](https://i.imgyukle.com/2018/05/20/nXaSR.md.png)](https://imgyukle.com/i/nXaSR)
 
 ## 1.4	Overview of Document 
 The second section of the document describes the overall system with showing a diagram. Moreover, the second section contains the functionalities of the project and user characteristic. Last chapter gives the detail about requirements of system. It has three subtitles: external interface requirements, functional and non-functional requirements.
@@ -58,7 +58,7 @@ There is only one actors in this project: developer. The developer has a wristba
 
 A use case of the project can be shown in figure 1.
 
-[![image](https://i.hizliresim.com/Oyj033.png)](https://hizliresim.com/Oyj033)
+![nXHse.png](https://i.imgyukle.com/2018/05/20/nXHse.png)
 
 **Figure 1: Use case of the project**
 
@@ -67,13 +67,13 @@ A use case of the project can be shown in figure 1.
 The system basically has 2 different modes: a training mode and a recognition mode. 
 
 In the training mode system takes raw data from the sensor, then it detects the gestural information using an algorithm. These gestural information is saved to the database. The activity diagram of training mode can be seen at figure 2.
-[![image](https://i.hizliresim.com/YOGW3j.png)](https://hizliresim.com/YOGW3j)
+![nXLFN.png](https://i.imgyukle.com/2018/05/20/nXLFN.png)
 
 **Figure 2: Activity diagram of training mode**
 
 In the recognition mode the systems again take raw data from the sensor and detects the gestural information. Compares this information with the predefined gesture information (from training) to see if there is a match. If there is a match system recognizes the gesture. System gives results to the developer about if the gesture is recognized or not. The activity diagram of recognition mode can be seen at figure 3.
 
-[![image](https://i.hizliresim.com/LOjy2z.png)](https://hizliresim.com/LOjy2z)
+![nXOnP.png](https://i.imgyukle.com/2018/05/20/nXOnP.png)
 
 **Figure 3: activity diagram of recognition mode**
 
@@ -167,7 +167,6 @@ _Initial Step-by-Step Description:_
 1. Developer wears the wristband.
 1. Developer runs the application.
 1. Developer opens the training mode.
-1. Developer picks to add gesture.
 1. Developer make gestures.
 1. The system saves these gestures to its database
 
@@ -175,7 +174,6 @@ _Exception Path:_
 1. Developer wears the wristband.
 1. Developer runs the application.
 1. Developer opens the training mode.
-1. Developer picks to add gesture.
 1. Developer make gestures.
 1. The system fails to save this gestures to its database 
  
@@ -184,17 +182,15 @@ _Exception Path:_
 _Initial Step-by-Step Description:_
 1. Developer wears the wristband.
 1. Developer runs the application.
-1. Developer opens the training mode.
-1. Developer pick to delete gestures.
-1. Developer enter the name of gesture or the number of gesture.
+1. Developer opens the delete mode.
+1. Developer enter the id number of gesture.
 1. The system deletes the gesture from its database.
 
 _Exception Path:_
 1. Developer wears the wristband.
 1. Developer runs the application.
-1. Developer opens the training mode.
-1. Developer pick to delete gestures.
-1. Developer enter the name of gesture or the number of gesture.
+1. Developer opens the delete mode.
+1. Developer enter the id number of gesture.
 1. The system fails to delete the gesture from its database.
 
 ## 3.3	Non-Functional Requirements
